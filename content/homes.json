@@ -1,0 +1,133 @@
+{
+  "homes": [
+    {
+      "slug": "nohea-lot-31",
+      "name": "Nohea Lot 31",
+      "sample": false,
+      "community": "Nohea at Mauna Lani",
+      "area": "Kohala Coast",
+      "status": "For sale",
+      "listing_url": null,
+      "year": 2026,
+      "sqft": 2509,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "lot": "0.25 acres",
+      "scope": "Design, construction and interiors",
+      "interiors": "Birkeland Design House",
+      "summary": "A home built around a pool and spa at Nohea, Mauna Lani, with a great room that opens to a covered lanai.",
+      "story": [
+        "Nohea Lot 31 wraps around a pool and a raised spa. The great room has high ceilings and clerestory windows, and wide glass doors open it to a covered lanai with a wood ceiling.",
+        "One bath has a freestanding tub beside a glass wall, facing a private garden with a lava rock wall and an outdoor shower."
+      ],
+      "details": [
+        "Pool with a raised spa",
+        "Covered lanai with a wood ceiling",
+        "Great room with high ceilings and clerestory windows",
+        "Wide sliding glass doors to the lanai",
+        "Kitchen with wood cabinetry and a stone island",
+        "Garden bath with a freestanding tub and an outdoor shower"
+      ],
+      "palette": ["#7F97A6", "#5A6B78", "#B9A68C", "#8C6F57", "#A9B4A2", "#C9C2B4"],
+      "photos": ["03", "08", "09", "12", "11", "04", "10", "01", "15", "02", "05", "07", "06"],
+      "alts": {
+        "03": "Pool, raised spa and lawn behind Nohea Lot 31, with the home wrapping around them",
+        "08": "Pool and raised spa at dusk, with the home lit behind",
+        "09": "Great room with high ceilings, clerestory windows and glass doors on both sides",
+        "12": "Kitchen with wood cabinetry, a stone island and woven pendant lights",
+        "11": "Dining table looking through open glass doors to the lanai and pool",
+        "04": "Covered lanai with a wood ceiling and outdoor seating, open to the kitchen",
+        "10": "Living area with a sectional sofa beneath clerestory windows",
+        "01": "Freestanding tub beside a glass wall facing a lava rock garden",
+        "15": "Outdoor shower in a private garden enclosed by a lava rock wall",
+        "02": "Outdoor shower against a dark stone panel, framed by red ti plants",
+        "05": "Lounge chairs on the pool deck, with palms beyond the lawn",
+        "07": "Spa and lanai at dusk",
+        "06": "Hallway with high ceilings, wood floors and built-in wood cabinetry"
+      }
+    },
+    {
+      "slug": "hapuna-lot-10",
+      "name": "Hapuna Lot 10",
+      "sample": false,
+      "community": "Hapuna Estates",
+      "area": "Kohala Coast",
+      "status": "Sold",
+      "year": 2025,
+      "sqft": 3000,
+      "bedrooms": 4,
+      "bathrooms": 5,
+      "lot": "1 acre",
+      "scope": "Design, construction and interiors",
+      "interiors": "Birkeland Design House",
+      "summary": "A four-bedroom home on a one-acre lot at Hapuna Estates, designed and built by our team with interiors by Birkeland Design House.",
+      "story": [
+        "Hapuna Lot 10 is a four-bedroom, five-bath home of about 3,000 square feet, on a one-acre lot at Hapuna Estates on the Kohala Coast.",
+        "Stone walls and wood plank ceilings run through the house. The great room opens to a covered lanai, the pool and spa, and a fire pit lounge on the lawn.",
+        "We designed and built it, with interiors by Birkeland Design House, and finished it in 2025. It has since sold."
+      ],
+      "details": [
+        "Stone walls inside and at the front entry",
+        "Wood plank ceilings, vaulted in the great room",
+        "Kitchen with dark wood cabinetry and a stone waterfall island",
+        "Bath with a freestanding tub and an outdoor shower",
+        "Covered lanai with outdoor living and dining",
+        "Pool and spa, with a fire pit lounge on the lawn"
+      ],
+      "palette": ["#8D9A9F", "#B2A794", "#7D8985", "#C6C2B7", "#6E6F67", "#9A9384", "#838F8C", "#A9A291"],
+      "photos": ["01", "02", "41", "42", "04", "05", "06", "09", "10", "13", "14", "20", "15", "17", "27", "34", "36", "37", "38", "31", "39", "33", "22", "43"],
+      "layout": ["a", "b", "d", "d", "b", "a", "d", "d", "b", "b", "b", "a", "b", "b", "b", "b", "e", "d", "d", "b", "a", "d", "d", "e"],
+      "alts": {
+        "01": "Front of Hapuna Lot 10 at dusk, with a curved driveway, lawn and olive trees",
+        "02": "Entry with a stone wall, a wood bench and a framed surf print, under a wood plank ceiling",
+        "41": "Front entry at dusk, framed in stone, looking through glass doors to the sunset",
+        "42": "Front of the home at dusk, with stone and vertical board siding and a lit entry",
+        "04": "Great room with a vaulted wood plank ceiling and a stone wall, open to the lanai and pool",
+        "05": "Living area with a white sofa and a dark round coffee table in front of a stone wall",
+        "06": "Kitchen with dark wood cabinetry, a stone waterfall island and black pendant lights",
+        "09": "Dining table with upholstered chairs in front of the kitchen",
+        "10": "Office seen through steel-framed glass doors set in a stone wall",
+        "13": "Bedroom with a vaulted wood plank ceiling and two lounge chairs",
+        "14": "Bathroom vanity with two sinks, brass fixtures and woven pendant lights",
+        "20": "Bathroom with a stone-topped double vanity, two mirrors and dark tile floors",
+        "15": "Bathroom with a freestanding tub and a glass door to an outdoor shower garden",
+        "17": "Outdoor shower against a lava rock wall, with tropical plants",
+        "27": "Powder room with dark tile, a stone vanity and a round sink",
+        "34": "Outdoor dining table under the covered lanai",
+        "36": "The home at golden hour, reflected in the pool",
+        "37": "Covered lanai at dusk with a sofa, looking out to the pool and fire pit",
+        "38": "Fire pit lounge on the lawn at sunset",
+        "31": "Pool with lounge chairs and umbrellas in front of the home",
+        "39": "Pool at sunset with lounge chairs and scalloped umbrellas",
+        "33": "The home and pool across the lawn, with mountains behind",
+        "22": "Palms and lava rock landscaping beside the home's board siding, with a lounge chair under the eaves",
+        "43": "Aerial view of the one-acre lot, with the home, pool, lawn and driveway"
+      }
+    },
+    {
+      "slug": "kohanaiki-lot-22",
+      "name": "Kohanaiki Lot 22",
+      "sample": false,
+      "community": "Kohanaiki",
+      "area": "Kona",
+      "status": "Planned",
+      "year": null,
+      "sqft": null,
+      "bedrooms": null,
+      "bathrooms": null,
+      "lot": null,
+      "scope": "Design, construction and interiors",
+      "interiors": "Birkeland Design House",
+      "summary": "A home planned for Lot 22 at Kohanaiki, in Kona.",
+      "story": [],
+      "details": null,
+      "palette": ["#8B918A"],
+      "renderings": true,
+      "photos": ["01"],
+      "alts": {
+        "01": "Rendering of the planned home at Kohanaiki Lot 22: a single-story home with deep eaves, a covered lanai with wide glass doors, and a lawn above a lava rock wall"
+      }
+    }
+  ],
+  "team_palette": { "wolfes": "#A39C8F", "birkelands": "#8F9893" }
+}

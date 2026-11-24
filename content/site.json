@@ -1,0 +1,160 @@
+{
+  "name": "Wolfe Design Build",
+  "legal_name": "Wolfe Design Build LLC",
+  "url": "https://www.wolfedesignbuildhawaii.com",
+  "email": "michele@wolfedesignbuildhawaii.com",
+  "phone": "+18088307855",
+  "phone_display": "808 830 7855",
+  "city": "Kailua-Kona",
+  "region": "HI",
+  "island": "Hawaiʻi Island",
+  "license": "CT-38663",
+  "form_endpoint": "https://formsubmit.co/ajax/michele@wolfedesignbuildhawaii.com",
+  "cta_label": "Get in touch",
+  "footer_blurb": "Homes designed and built on Hawaiʻi Island, by a small family-run team in Kailua-Kona.",
+
+  "launch_blockers": [
+  ],
+
+  "areas": [
+    { "name": "Kona", "places": ["Kailua-Kona", "Kohanaiki", "Holualoa", "Keauhou"] }
+  ],
+
+  "home": {
+    "seo_title": "Custom Home Builder in Kona, Hawaiʻi | Wolfe Design Build",
+    "description": "A small, family-run team in Kailua-Kona that designs and builds luxury custom homes on the Big Island of Hawaiʻi. Interiors by Birkeland Design House.",
+    "hero_title": "We design and build luxury homes on Hawaiʻi Island",
+    "hero_text": "A small, family-run team building luxury custom homes on the Big Island, with our own in-house design studio, so each home moves faster, costs stay in check, and every detail is curated before it is built.",
+    "hero_photo": { "home": "hapuna-lot-10", "photo": "36" },
+    "chooser_title": "Our homes",
+    "chooser_text": "Select a home to see its photos and details.",
+    "approach_title": "The home in the drawings is the home that gets built",
+    "approach_text": [
+      "From concept to completion, we deliver thoughtfully designed, meticulously built residences that honor the beauty, climate, and character of the island we call home."
+    ],
+    "approach_photo": { "team": "wolfes", "caption": "Chris and Michele Wolfe" },
+    "areas_title": "Where we build",
+    "areas_text": "We build on the Kona side of Hawaiʻi Island, close to town.",
+    "cta_title": "Interested in our work?",
+    "cta_text": "Ask about one of our homes, or about building your own."
+  },
+
+  "homes_page": {
+    "seo_title": "Our Homes | Wolfe Design Build, Hawaiʻi Island",
+    "description": "Browse homes designed and built by Wolfe Design Build on Hawaiʻi Island, from the Kohala Coast to Kona.",
+    "title": "Homes",
+    "lead": "Homes designed and built by Wolfe Design Build. Open one for photos and details."
+  },
+
+  "faq": {
+    "seo_title": "Common Questions | Wolfe Design Build",
+    "description": "Short answers about Wolfe Design Build: how long a home takes, who designs our homes and interiors, and whether any homes are for sale.",
+    "title": "Common questions",
+    "lead": "Short answers to the questions we hear most.",
+    "list_title": "The basics",
+    "items": [
+      { "q": "How long does it take to build a luxury home in Hawaiʻi?", "a": "Our homes take about 18 months to build." },
+      { "q": "Who designs your homes?", "a": "We are a design-build firm. Chris Wolfe leads the design of every home." },
+      { "q": "Who does your interior design?", "a": "Birkeland Design House. Lauren Birkeland curates the interiors and finishes for our homes." },
+      { "q": "How long have you been a builder?", "a": "Over 35 years. We started in Utah, and we have been building on the Big Island since 2022." },
+      { "q": "Do you have a preferred lender?", "a": "Yes. We use Inner Core Capital. You are free to use any lender you like." },
+      { "q": "Do you build homes for clients?", "a": "We'd be happy to talk about it if you have a project in mind." },
+      { "q": "Are any of your homes for sale?", "a": "Yes. Nohea Lot 31 at Mauna Lani is for sale now. You can see it on the Homes page." }
+    ]
+  },
+
+  "about": {
+    "seo_title": "About Wolfe Design Build | Kailua-Kona, Hawaiʻi",
+    "description": "Meet the family-run team behind Wolfe Design Build in Kailua-Kona: Chris and Michele Wolfe, and Lauren and Makai Birkeland.",
+    "title": "About us",
+    "lead": "Wolfe Design Build is a small, tight-knit, family-run studio that designs, builds and sells homes.",
+    "story_title": "Who we are",
+    "story": [
+      "With over 35 years of experience, we are a full-service design-build construction company specializing in luxury custom homes. Founded in Utah and building on the Big Island of Hawaiʻi since 2022, our firm blends decades of craftsmanship with a deep understanding of island living.",
+      "Our reputation is built on integrity, attention to detail, and a commitment to creating timeless homes of exceptional quality."
+    ],
+    "story_prompt": "Add two or three sentences: how the company started, and when the family came to the island.",
+    "story_photo": { "home": "hapuna-lot-10", "photo": "02" },
+    "team_title": "The team",
+    "team": [
+      {
+        "photo": "wolfes",
+        "caption": "Chris and Michele Wolfe",
+        "people": [
+          { "name": "Chris Wolfe", "role": "Contractor", "bio": "Chris takes on the roles of home design and construction management, so the home in the drawings is the home that gets built. With over 35 years of experience in the industry he brings his passion for design and construction to every project." },
+          { "name": "Michele Wolfe", "role": "Lead project management", "bio": "Michele is the one who keeps things running smooth. From bidding out projects to managing orders, she is able to juggle the back end of every project and keep things on track." }
+        ]
+      },
+      {
+        "photo": "birkelands",
+        "caption": "Lauren and Makai Birkeland",
+        "people": [
+          { "name": "Lauren Birkeland", "role": "Principal designer, Birkeland Design House", "bio": "Lauren leads Birkeland Design House and curates the interiors and finishes for Wolfe Homes. She grew up surrounded by the world of construction and architecture. From site plans to interior design, her love for design is present in every project." },
+          { "name": "Makai Birkeland", "role": "Site manager", "bio": "Makai manages each project day to day. From budget and bids, to subcontractors, permits, and closeout, so nothing slips between design and build." }
+        ]
+      }
+    ],
+    "bio_prompt": "Add one or two sentences in their own words.",
+    "bdh_title": "Interiors by Birkeland Design House",
+    "bdh_text": [
+      "Proudly partnered with Birkeland Design House to keep the design in-house. From architectural features to fixtures to furnishing, they work to perfectly curate each space while keeping things cohesive and in budget."
+    ],
+    "bdh_url": "https://www.birkelanddesignhouse.com/",
+    "bdh_photo": { "home": "hapuna-lot-10", "photo": "04" }
+  },
+
+  "contact": {
+    "seo_title": "Contact Wolfe Design Build | Kailua-Kona, Hawaiʻi",
+    "description": "Get in touch with Wolfe Design Build in Kailua-Kona, on the Big Island of Hawaiʻi, by email, phone or the contact form.",
+    "title": "Contact",
+    "lead": "We look forward to collaborating! Please reach out by email, phone or the form.",
+    "location": "Kailua-Kona, Hawaiʻi"
+  },
+
+  "privacy": {
+    "seo_title": "Privacy | Wolfe Design Build",
+    "description": "What the Wolfe Design Build website collects, how it is used, and how to reach us about it.",
+    "title": "Privacy",
+    "lead": "This site collects as little as it can. Here is what that means.",
+    "updated": "November 23, 2026",
+    "sections": [
+      {
+        "h": "What we collect",
+        "p": [
+          "Only what you type into the contact form: your name, your email, your message, and your phone number and lot location if you add them. If you email or call us, we have what you send."
+        ]
+      },
+      {
+        "h": "How we use it",
+        "p": [
+          "To reply to you. We do not sell it, rent it, or share it for marketing."
+        ]
+      },
+      {
+        "h": "Who else handles it",
+        "p": [
+          "The contact form is delivered to our inbox by FormSubmit (formsubmit.co), a form delivery service. Their own privacy policy covers how they handle messages on the way to us.",
+          "This site is hosted by GitHub Pages. Like most hosts, GitHub keeps basic server logs, such as visitors' IP addresses, for security."
+        ]
+      },
+      {
+        "h": "Cookies and tracking",
+        "p": [
+          "This site sets no cookies and uses no analytics, ads or tracking scripts. Its fonts and images are served from this site, not from other companies. Because nothing here tracks you, your browser's Do Not Track setting changes nothing on this site."
+        ]
+      },
+      {
+        "h": "Your choices",
+        "p": [
+          "To ask what we have from you, or to have it deleted, email {email}."
+        ]
+      },
+      {
+        "h": "Changes",
+        "p": [
+          "If this page changes, the new version will be posted here with a new date."
+        ]
+      }
+    ]
+  }
+}
