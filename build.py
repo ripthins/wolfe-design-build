@@ -245,6 +245,7 @@ def business_schema():
         "email": SITE["email"],
         "telephone": SITE["phone"],
         "description": SITE["home"]["description"],
+        "image": SITE["url"] + "/assets/brand/share.jpg",
         "address": {"@type": "PostalAddress", "addressLocality": SITE["city"],
                     "addressRegion": SITE["region"], "addressCountry": "US"},
         "areaServed": [{"@type": "Place", "name": a["name"] + ", Hawaii"} for a in SITE["areas"]],
@@ -358,7 +359,9 @@ def layout(path, title, description, body, active=None, schema=(), og_image=None
         preview_meta += '<meta name="robots" content="noindex, nofollow">\n'
     elif LIVE:
         preview_meta += '<meta name="robots" content="index, follow, max-image-preview:large">\n'
-    og_img = f'<meta property="og:image" content="{og_image}">\n' if og_image else ""
+    # The picture shown when the link is texted or shared. Must be a full address.
+    og_image = og_image or f"{SITE['url']}/assets/brand/share.jpg"
+    og_img = f'<meta property="og:image" content="{og_image}">\n'
     schemas = "\n".join(json_ld(s) for s in schema)
     if PREVIEW:
         # The artifact preview has its own security policy and only allows Google-hosted fonts.
@@ -665,7 +668,8 @@ def page_house(h, prev_h, next_h):
     title = f'{h["name"]}, {location(h)} | Wolfe Design Build'
     desc = h["summary"]
     schema = [breadcrumb_schema([("Home", ""), ("Homes", "homes.html"), (h["name"], f'homes/{h["slug"]}.html')])]
-    return layout(f'homes/{h["slug"]}.html', title, desc, body, "homes", schema)
+    share = f"{SITE['url']}/assets/img/homes/{h['slug']}/{h['photos'][0]}-1400.jpg"
+    return layout(f'homes/{h["slug"]}.html', title, desc, body, "homes", schema, og_image=share)
 
 
 def page_faq():
